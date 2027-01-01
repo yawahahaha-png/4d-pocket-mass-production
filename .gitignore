@@ -1,0 +1,5 @@
+*.baiduyun.uploading.cfg
+*.baiduyun.p.downloading
+.DS_Store
+Thumbs.db
+node_modules/
