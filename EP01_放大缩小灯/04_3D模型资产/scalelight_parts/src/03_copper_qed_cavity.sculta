@@ -1,0 +1,12 @@
+# Part 3: OFHC copper QED cavity per V2 exploded view: flange O52, cone to O31, 8-turn micro-channel, 32 fins
+x0 = -62.6
+x1 = -42.6
+def rc(x) = 24.6 if x < -63.4 else (15.5 if x > -41.9 else 24.6 - 9.1 * (x + 63.4) / 21.5)
+_cone = lathe([(22.4, -66.2), (25.6, -66.2), (26, -65.8), (26, -64.0), (25.6, -63.6), (24.6, -63.4), (15.5, -41.9), (15.5, -40.4), (15.1, -40), (11.4, -40), (11.4, -31.3), (11.1, -31), (8.8, -31), (8.8, -40), (12.5, -41.9), (21.6, -63.4)])
+n = 480
+turns = 8
+_path = [(rc(x0 + (x1 - x0) * i / n) * cos(2 * pi * turns * i / n), rc(x0 + (x1 - x0) * i / n) * sin(2 * pi * turns * i / n), x0 + (x1 - x0) * i / n) for i in range(n + 1)]
+_groove = sweep(rect2d(1.2, 2.0), _path, up=(0, 0, 1)) | rot(0, 90, 0)
+_fin = box(9.2, 0.6, 4.2, at=(-35.6, 0, 13.2))
+qed_cavity = _cone | cut(_groove) | add(union([_fin | rot(11.25 * i, 0, 0) for i in range(32)]))
+  | smooth(28) | mat("ofhc_copper", color=hexc(198, 125, 83), metallic=0.96, roughness=0.24)

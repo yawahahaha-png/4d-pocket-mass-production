@@ -1,0 +1,8 @@
+# 放大缩小灯 Pro - shared parameters (mm). Sculta X = glTF X (lens at -X), Sculta Z = glTF +Y (button up), Sculta -Y = glTF +Z
+units("mm")
+def hexc(r, g, b) = (r / 255, g / 255, b / 255)
+# revolve() profiles are written as (radius, X); ax() lays the Z axis onto +X
+def ax(m) = m | rot(0, 90, 0)
+def pol(r, a) = (r * cos(a * pi / 180), r * sin(a * pi / 180))
+# hollow lathe part: repeat the first point, otherwise Sculta caps the profile to the axis
+def lathe(p) = ax(revolve(p + [p[0]], segs=128))

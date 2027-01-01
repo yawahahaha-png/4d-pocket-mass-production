@@ -1,0 +1,201 @@
+{
+ "parts": {
+  "01_lens_and_sensor": {
+   "watertight": true,
+   "x": [
+    -82.4,
+    -66.6
+   ],
+   "spec_x": [
+    -82.4,
+    -66.6
+   ],
+   "size": [
+    15.8,
+    60.0,
+    60.0
+   ],
+   "tris": 49664,
+   "solids": [
+    "sapphire_lens",
+    "raman_ring",
+    "lens_barrel",
+    "knurl_ring",
+    "bezel_ring"
+   ]
+  },
+  "02_flared_head_shell": {
+   "watertight": true,
+   "x": [
+    -84.0,
+    -24.0
+   ],
+   "spec_x": [
+    -84,
+    -24
+   ],
+   "size": [
+    60.0,
+    64.0,
+    64.0
+   ],
+   "tris": 9984,
+   "solids": [
+    "head_shell"
+   ]
+  },
+  "03_copper_qed_cavity": {
+   "watertight": true,
+   "x": [
+    -66.2,
+    -31.0
+   ],
+   "spec_x": [
+    -66.2,
+    -31
+   ],
+   "size": [
+    35.2,
+    52.0,
+    52.0
+   ],
+   "tris": 14826,
+   "solids": [
+    "qed_cavity"
+   ]
+  },
+  "04a_q1_pcb": {
+   "watertight": true,
+   "x": [
+    -30.0,
+    -26.0
+   ],
+   "spec_x": [
+    -30,
+    -26
+   ],
+   "size": [
+    4.0,
+    29.08,
+    29.08
+   ],
+   "tris": 5494,
+   "solids": [
+    "terminals",
+    "q1_mark",
+    "q1_chip",
+    "pcb",
+    "passives",
+    "inductors",
+    "gold_contacts"
+   ]
+  },
+  "04b_red_switch_assembly": {
+   "watertight": true,
+   "x": [
+    -15.1,
+    9.2
+   ],
+   "spec_x": [
+    -15.1,
+    9.2
+   ],
+   "size": [
+    24.3,
+    9.42,
+    10.6
+   ],
+   "tris": 7860,
+   "solids": [
+    "switch_button",
+    "spring_rear",
+    "spring_front"
+   ]
+  },
+  "05_yellow_handle_barrel": {
+   "watertight": true,
+   "x": [
+    -30.0,
+    67.0
+   ],
+   "spec_x": [
+    -30,
+    67
+   ],
+   "size": [
+    97.0,
+    34.8,
+    34.8
+   ],
+   "tris": 9586,
+   "solids": [
+    "led_blue",
+    "led_amber",
+    "barrel"
+   ]
+  },
+  "06a_energy_core": {
+   "watertight": true,
+   "x": [
+    -10.0,
+    62.0
+   ],
+   "spec_x": [
+    -10,
+    62
+   ],
+   "size": [
+    72.0,
+    29.0,
+    29.0
+   ],
+   "tris": 3750,
+   "solids": [
+    "positive_contact",
+    "copper_busbars",
+    "cell"
+   ]
+  },
+  "06b_magnetic_tailcap": {
+   "watertight": true,
+   "x": [
+    67.0,
+    84.0
+   ],
+   "spec_x": [
+    67,
+    84
+   ],
+   "size": [
+    17.0,
+    34.8,
+    34.8
+   ],
+   "tris": 10744,
+   "solids": [
+    "tailcap",
+    "charge_ring",
+    "charge_pins"
+   ]
+  }
+ },
+ "length": 168.0,
+ "interference_dx0": [],
+ "interference_dx-2.9": [],
+ "interference_dx2.9": [],
+ "gaps": {
+  "qed_cavity~head_shell": 0.994,
+  "qed_cavity~barrel": 1.0,
+  "cell~barrel": 1.2,
+  "copper_busbars~barrel": 0.409,
+  "raman_ring~sapphire_lens": 0.25,
+  "raman_ring~head_shell": 7.098,
+  "pcb~barrel": 0.4,
+  "barrel~head_shell": 0.0,
+  "lens_barrel~qed_cavity": 6.262,
+  "qed_cavity~inductors": 1.0,
+  "switch_button~cell": 0.7,
+  "spring_rear~cell": 0.083
+ },
+ "pass": true
+}

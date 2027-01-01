@@ -1,0 +1,23 @@
+# Part 4A: round board, built facing +Z then turned to face the lens (-X), up = +Z
+def face(m) = m | rot(90, 0, -90)
+gold = hexc(214, 168, 86)
+_disc = cyl(14.6, 1.6, segs=128, z0=26) | cut(cyl(1.3, 4, segs=32), at=[(14.6, 0, 27), (-14.6, 0, 27), (0, 14.6, 27), (0, -14.6, 27)])
+pcb = face(_disc | bevel(top_rim, 0.15)) | smooth(30) | mat("solder_mask_black", color=hexc(26, 27, 30), metallic=0.15, roughness=0.42)
+q1_chip = face(extrude2d(rect2d(10, 10, r=0.8, segs=6), 27.6, 29.0) | bevel(top_rim, 0.18, segs=2))
+  | smooth(30) | mat("q1_obsidian", color=hexc(20, 21, 25), metallic=0.25, roughness=0.3)
+q1_mark = face(text3d("Q1", height=3.2, depth=0.04) | align(x, center, 0) | align(y, center, 0) | align(z, min, 29.0))
+  | mat("laser_grey", color=hexc(205, 208, 214), metallic=0.1, roughness=0.55)
+# 24 passives around the chip + gold pads (proud 0.05)
+_slots = [(-6.5 + 2.6 * i, 8.2, 0) for i in range(6)] + [(-6.5 + 2.6 * i, -8.2, 0) for i in range(6)] + [(8.2, -6.5 + 2.6 * i, 90) for i in range(6)] + [(-8.2, -6.5 + 2.6 * i, 90) for i in range(6)]
+passives = face(union([box(0.8, 0.8, 0.6, z0=27.65) | rot(0, 0, a) | move(x, y, 0) for (x, y, a) in _slots]))
+  | mat("ceramic_dark", color=hexc(78, 70, 62), metallic=0.1, roughness=0.5)
+_caps = [box(0.2, 0.8, 0.6, z0=27.65) | rot(0, 0, a) | move(x + s * 0.5 * (1 if a == 0 else 0), y + s * 0.5 * (0 if a == 0 else 1), 0) for (x, y, a) in _slots for s in [-1, 1]]
+terminals = face(union(_caps)) | mat("tin_silver", color=hexc(200, 202, 206), metallic=0.9, roughness=0.3)
+_pads = [box(1.7, 1.0, 0.05, z0=27.6) | rot(0, 0, a) | move(x, y, 0) for (x, y, a) in _slots]
+_pins = [box(0.28, 1.0, 0.18, z0=27.6) | move(-4.2 + 0.7 * i, 5.5, 0) | rot(0, 0, 90 * k) for i in range(13) for k in range(4)]
+_lugs = [cyl(2.1, 0.06, segs=40, z0=27.6) | cut(cyl(1.3, 4, segs=32, at=(0, 0, 27))) | move(14.6, 0, 0) | intersect(cyl(14.4, 4, segs=128, at=(0, 0, 27))) | rot(0, 0, 90 * k) for k in range(4)]
+_vias = [cyl(0.22, 0.05, segs=12, z0=27.6, at=(pol(11.2, 20 + 5 * i + 90 * k)[0], pol(11.2, 20 + 5 * i + 90 * k)[1], 0)) for i in range(11) for k in [1, 3]] + [cyl(0.22, 0.05, segs=12, z0=27.6, at=(pol(11.2, 52 + 5 * i + 90 * k)[0], pol(11.2, 52 + 5 * i + 90 * k)[1], 0)) for i in range(5) for k in [0, 2]]
+gold_contacts = face(union(_pads + _pins + _lugs + _vias)) | mat("gold", color=gold, metallic=0.95, roughness=0.25)
+# two taller parts reach the front limit X=-30
+inductors = face(union([box(2.2, 2.2, 2.4, z0=27.6) | bevel(vertical, 0.4, segs=2) | move(x, y, 0) for (x, y) in [(9.9, 7.9), (-9.9, -7.9)]]) | intersect(cyl(14.3, 10, segs=96, at=(0, 0, 28))))
+  | smooth(30) | mat("ferrite", color=hexc(44, 45, 49), metallic=0.3, roughness=0.5)

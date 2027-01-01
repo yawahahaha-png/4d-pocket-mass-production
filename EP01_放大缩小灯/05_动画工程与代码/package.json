@@ -1,0 +1,23 @@
+{
+  "name": "scalelight-pro-ep01",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "sync": "node scripts/sync-assets.mjs",
+    "dev": "node scripts/sync-assets.mjs && vite --port 5173 --open",
+    "build": "node scripts/sync-assets.mjs && vite build",
+    "render": "node scripts/render.mjs",
+    "stills": "node scripts/render.mjs --stills",
+    "preview": "node scripts/render.mjs --preview",
+    "check": "node scripts/render.mjs --check"
+  },
+  "dependencies": {
+    "playwright-core": "1.57.0"
+  },
+  "devDependencies": {
+    "vite": "7.2.7",
+    "three": "0.185.0",
+    "@fontsource/montserrat": "5.2.8"
+  }
+}

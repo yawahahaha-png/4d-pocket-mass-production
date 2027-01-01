@@ -1,0 +1,15 @@
+# Part 4B: crimson slider 24.3 x 10.6 (blueprint), neutral position centred in the slot (X=-2.95), travel +/-2.9
+xc = -2.95
+# rounded stadium paddle + saddle-shaped grip hump
+def ins(d) = slot2d(24.3 - 2 * d, 10.6 - 2 * d, segs=56)
+_paddle = loft([(15.7, ins(0.25)), (15.95, ins(0))] + [(17.35 + 1.15 * sin(15 * i * pi / 180), ins(1.15 * (1 - cos(15 * i * pi / 180)))) for i in range(7)]) | move(xc, 0, 0)
+_side = fillet2d([(xc - 8.6, 17.0, 0), (xc + 8.6, 17.0, 0), (xc + 8.6, 18.35, 0), (xc + 5.6, 18.45, 7.0), (xc + 3.5, 19.6, 1.4), (xc - 3.5, 19.6, 1.4), (xc - 5.6, 18.45, 7.0), (xc - 8.6, 18.35, 0)], segs=8)
+_crown = extrude2d(fillet2d([(-5.25, 16.9, 0), (5.25, 16.9, 0), (5.25, 19.7, 2.2), (-5.25, 19.7, 2.2)], segs=8), -14, 10, plane="yz")
+_hump = extrude2d(_side, -7, 7, plane="xz") | intersect(_crown)
+_cuts = [cyl(0.42, 14, segs=20, axis=y, at=(xc - 2.5 + 1.25 * i, 0, 19.68)) for i in range(5)]
+_stem = box(5.0, 4.0, 4.4, at=(xc, 0, 13.7)) | bevel(vertical, 0.5, segs=3)
+switch_button = _paddle | add(_hump) | cut(union(_cuts)) | add(_stem)
+  | smooth(34) | mat("crimson_anodized", color=hexc(168, 36, 36), metallic=0.78, roughness=0.32)
+def coil(cx) = [(cx + 1.0 * cos(2 * pi * 4.5 * i / 108), 1.0 * sin(2 * pi * 4.5 * i / 108), 10.38 + 5.08 * i / 108) for i in range(109)]
+spring_front = tube(coil(xc - 5.2), r=0.2) | smooth(40) | mat("spring_steel", color=hexc(196, 199, 204), metallic=0.95, roughness=0.2)
+spring_rear = tube(coil(xc + 5.2), r=0.2) | smooth(40) | mat("spring_steel", color=hexc(196, 199, 204), metallic=0.95, roughness=0.2)

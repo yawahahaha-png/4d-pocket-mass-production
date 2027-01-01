@@ -1,0 +1,11 @@
+# Part 6A: solid-state cell O27.6 x 68 (X -6..62) + gold contact + copper busbars/hoops (proud 0.7)
+_bars = [box(64, 1.0, 3.2, at=(27.5, 14.0, 0)), box(64, 1.0, 3.2, at=(27.5, -14.0, 0))]
+_hoop = pipe(14.5, 13.5, 3.2)
+_cu = ax(_hoop | move(0, 0, 14.0)) | add(ax(_hoop | move(0, 0, 57.0))) | add(union(_bars))
+copper_busbars = _cu | smooth(30) | mat("ofhc_copper", color=hexc(198, 125, 83), metallic=0.96, roughness=0.24)
+_pocket = extrude2d(slot2d(44, 5.4, segs=32), 10.1, 20) | move(-13, 0, 0)
+cell = ax(revolve([(0, -6), (13.2, -6), (13.8, -5.4), (13.8, 61.4), (13.2, 62), (0, 62)], segs=128))
+  | cut(_pocket) | cut(_cu)
+  | smooth(28) | mat("brushed_aluminium", color=hexc(196, 199, 204), metallic=0.90, roughness=0.26)
+positive_contact = ax(revolve([(0, -10), (2.6, -10), (3.0, -9.6), (3.0, -7.4), (4.0, -7.2), (4.0, -6), (0, -6)], segs=64))
+  | smooth(30) | mat("gold", color=hexc(214, 168, 86), metallic=0.95, roughness=0.25)

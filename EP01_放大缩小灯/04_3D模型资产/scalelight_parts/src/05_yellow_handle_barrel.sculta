@@ -1,0 +1,12 @@
+# Part 5: warm-gold barrel r17.4, X -24..67, threaded spigot to -30, recessed switch deck + through slot, LED wells, scale marks
+_sp = [(15.6, -30), (15.9, -29.7), (15.9, -29.2), (15.5, -29.0), (15.5, -28.6), (15.9, -28.4), (15.9, -27.9), (15.5, -27.7), (15.5, -27.3), (15.9, -27.1), (15.9, -26.6), (15.5, -26.4), (15.5, -26.0), (15.9, -25.8), (15.9, -24.0)]
+_tube = lathe(_sp + [(17.0, -24), (17.4, -23.6), (17.4, 66.6), (17.0, 67), (15.4, 67), (15, 66.6), (15, 65.2), (15.35, 65.0), (15.35, 64.6), (15, 64.4), (15, 63.8), (15.35, 63.6), (15.35, 63.2), (15, 63.0), (15, -29.7), (15.2, -30)])
+_deck = extrude2d(slot2d(31.9, 12.0, segs=64), 15.5, 20) | move(-2.95, 0, 0)
+_slot = extrude2d(slot2d(21.0, 4.8, segs=32), 8, 20) | move(-2.95, 0, 0)
+_led = [cyl(0.95, 1.8, segs=40, at=(16.9, 0, 17.4)), cyl(0.95, 1.8, segs=40, at=(21.2, 0, 17.4))]
+def mark(m) = m | move(0, 0, 17.4) | rot(28, 0, 0)
+_marks = [mark(box(2.0, 0.32, 0.4, at=(-13.2, 0, 0))), mark(box(0.32, 2.0, 0.4, at=(-13.2, 0, 0))), mark(box(2.0, 0.32, 0.4, at=(8.4, 0, 0))), mark(box(16.6, 0.22, 0.34, at=(-2.4, 0, 0)))]
+barrel = _tube | cut(_deck) | cut(_slot) | cut(union(_led)) | cut(union(_marks))
+  | smooth(28) | mat("gold_anodized", color=hexc(200, 173, 107), metallic=0.84, roughness=0.34)
+led_blue = cyl(0.9, 0.6, segs=40, z0=16.55, at=(16.9, 0, 0)) | mat("led_blue", color=hexc(0, 150, 214), metallic=0, roughness=0.3, emissive=hexc(40, 170, 255))
+led_amber = cyl(0.9, 0.6, segs=40, z0=16.55, at=(21.2, 0, 0)) | mat("led_amber", color=hexc(245, 194, 107), metallic=0, roughness=0.3, emissive=hexc(255, 176, 64))
