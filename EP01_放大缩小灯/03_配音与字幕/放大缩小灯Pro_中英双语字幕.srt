@@ -1,0 +1,234 @@
+1
+00:00:00,200 --> 00:00:01,600
+几十年来
+For decades,
+
+2
+00:00:01,600 --> 00:00:05,060
+它只存在于那个蓝色的口袋里
+it only lived inside that blue pocket.
+
+3
+00:00:05,220 --> 00:00:08,040
+今天 我们把它造出来了
+Today, we built it.
+
+4
+00:00:08,220 --> 00:00:12,060
+这就是全新的 放大缩小灯 Pro
+This is the all-new Big-Small Light Pro.
+
+5
+00:00:12,260 --> 00:00:13,980
+一百六十八毫米
+168 millimeters.
+
+6
+00:00:13,980 --> 00:00:15,800
+两百一十八克
+218 grams.
+
+7
+00:00:15,980 --> 00:00:17,500
+这是我们制造过
+The most precise portable
+
+8
+00:00:17,500 --> 00:00:21,700
+最精密的便携式量子光学仪器
+quantum optical instrument we have ever engineered.
+
+9
+00:00:21,880 --> 00:00:25,160
+保留你最熟悉的直觉交互
+With the intuitive control you already know.
+
+10
+00:00:25,340 --> 00:00:27,740
+向前推 放大
+Slide forward to expand.
+
+11
+00:00:27,740 --> 00:00:30,060
+向后推 缩小
+Slide back to compress.
+
+12
+00:00:30,240 --> 00:00:32,900
+在致敬经典的外壳之下
+Beneath an iconic silhouette
+
+13
+00:00:32,900 --> 00:00:36,120
+是一座微缩量子实验室
+lies a microscopic quantum laboratory.
+
+14
+00:00:36,300 --> 00:00:38,980
+六层精密模块化架构
+Six precision-engineered modular layers,
+
+15
+00:00:38,980 --> 00:00:44,260
+严丝合缝地封装进五级航空钛金属机身
+seamlessly housed inside Grade 5 aerospace titanium.
+
+16
+00:00:44,440 --> 00:00:46,920
+我们没有改写物理定律
+We didn't rewrite the laws of physics.
+
+17
+00:00:46,920 --> 00:00:50,040
+只是学会了精细调控它
+We simply learned to tune them.
+
+18
+00:00:50,220 --> 00:00:53,960
+内置的微型真空极化谐振腔
+A custom vacuum polarization cavity
+
+19
+00:00:53,960 --> 00:00:57,740
+能短暂重塑局域真空介电常数
+momentarily modulates local vacuum permittivity,
+
+20
+00:00:57,740 --> 00:01:00,040
+让构成物质的玻尔半径
+allowing the Bohr radius of every atom—
+
+21
+00:01:00,040 --> 00:01:02,220
+连同每一条化学键
+and every chemical bond—
+
+22
+00:01:02,220 --> 00:01:07,220
+实现零点零一倍到一百倍的无损等比缩放
+to scale seamlessly from 0.01x to 100x without loss.
+
+23
+00:01:07,420 --> 00:01:12,060
+面对金属、玻璃与橡胶共存的复杂物体
+For complex objects made of metal, glass, and rubber,
+
+24
+00:01:12,060 --> 00:01:15,080
+全新的 Q1 波前芯片
+the new Q1 Wavefront silicon
+
+25
+00:01:15,080 --> 00:01:19,400
+能在零点八毫秒内完成拉曼光谱建模
+completes Raman spectroscopic mapping in 0.8 milliseconds,
+
+26
+00:01:19,400 --> 00:01:22,780
+为每一种元素分配独立相位
+assigning an independent phase to every element—
+
+27
+00:01:22,780 --> 00:01:24,960
+多材质同步缩放
+scaling multi-material structures in sync,
+
+28
+00:01:24,960 --> 00:01:26,760
+零内应力撕裂
+with zero structural stress.
+
+29
+00:01:26,960 --> 00:01:30,800
+为了驯服轨道收缩释放的结合能
+To harness the binding energy released during compression,
+
+30
+00:01:30,800 --> 00:01:34,620
+我们设计了双向相位共轭光路
+we engineered a bidirectional phase-conjugate optical loop.
+
+31
+00:01:34,800 --> 00:01:39,020
+缩小物体释放的百分之九十四点二能量
+94.2 percent of the released energy
+
+32
+00:01:39,020 --> 00:01:41,080
+会被实时回收
+is recaptured in real time
+
+33
+00:01:41,080 --> 00:01:43,780
+反向为机身充电
+to recharge the solid-state core.
+
+34
+00:01:43,780 --> 00:01:45,940
+切换到放大模式
+Switch to expand,
+
+35
+00:01:45,940 --> 00:01:49,660
+储存的能量又会化作泵浦光
+and that stored energy becomes the pump beam
+
+36
+00:01:49,660 --> 00:01:52,560
+重新撑开微观世界
+that scales the microscopic world back up.
+
+37
+00:01:52,740 --> 00:01:55,260
+缩小 是在蓄能
+Compression charges it.
+
+38
+00:01:55,260 --> 00:01:57,820
+放大 是在释放
+Expansion unleashes it.
+
+39
+00:01:58,000 --> 00:02:00,260
+把两吨重的通勤工具
+Shrink a two-ton commute
+
+40
+00:02:00,260 --> 00:02:02,820
+缩到一枚钥匙扣大小
+down to the size of a key fob,
+
+41
+00:02:02,820 --> 00:02:05,920
+告别寻找车位的焦虑
+and leave parking behind.
+
+42
+00:02:06,120 --> 00:02:09,080
+或者 让一份微小的甜点
+Or turn a tiny treat
+
+43
+00:02:09,080 --> 00:02:11,420
+足以填满整个下午
+into an entire afternoon.
+
+44
+00:02:11,620 --> 00:02:13,260
+物理世界的尺度
+The scale of the physical world
+
+45
+00:02:13,260 --> 00:02:15,560
+从此由你掌握
+is now in your hands.
+
+46
+00:02:15,720 --> 00:02:17,960
+放大缩小灯 Pro
+Big-Small Light Pro.
+
+47
+00:02:17,960 --> 00:02:19,740
+现已开放预订
+Available for pre-order today.
